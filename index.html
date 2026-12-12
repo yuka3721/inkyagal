@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>松尾有香｜ポートフォリオ</title>
+  <meta name="description" content="株式会社Niwa2代表・松尾有香のポートフォリオ。小さくても、熱がある地域を。最初の地は大村。">
+  <style>
+    :root {
+      --bg: #fdf8ee;
+      --card: #ffffff;
+      --text: #33291f;
+      --sub: #6b5d4f;
+      --orange: #ee7b1a;
+      --orange-dark: #a84f08;
+      --green: #3f6b3a;
+      --green-light: #e8f0df;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.9;
+      overflow-wrap: anywhere;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 0 20px; }
+
+    /* 一番上 */
+    header {
+      text-align: center;
+      padding: 80px 0 72px;
+      background: linear-gradient(160deg, #ffe3bd 0%, #fdf8ee 70%);
+    }
+    .sun {
+      width: 88px; height: 88px; margin: 0 auto 24px;
+      border-radius: 50%;
+      background: var(--orange);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 40px;
+    }
+    .role { color: var(--green); font-weight: bold; }
+    h1 { font-size: clamp(32px, 8vw, 48px); letter-spacing: 0.1em; margin: 4px 0 20px; }
+    .catch { font-size: clamp(20px, 5vw, 28px); font-weight: bold; color: var(--orange-dark); line-height: 1.7; }
+    .catch span { display: inline-block; }
+    .button {
+      display: inline-block;
+      margin-top: 32px;
+      padding: 14px 36px;
+      border-radius: 999px;
+      background: var(--orange-dark);
+      color: #fff;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    .button:hover { opacity: 0.85; }
+
+    /* 共通 */
+    section { padding: 56px 0 8px; }
+    h2 { font-size: 24px; text-align: center; margin-bottom: 28px; }
+    h2::after {
+      content: "";
+      display: block;
+      width: 40px; height: 4px; margin: 8px auto 0;
+      border-radius: 2px;
+      background: var(--orange);
+    }
+    h3 { font-size: 18px; line-height: 1.6; margin-bottom: 8px; }
+    .box {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: 0 4px 16px rgba(120, 80, 30, 0.08);
+    }
+    .box p + p { margin-top: 16px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+    .icon { font-size: 32px; display: block; margin-bottom: 8px; }
+    .tag {
+      display: inline-block;
+      font-size: 12px; font-weight: bold;
+      color: var(--green);
+      background: var(--green-light);
+      border-radius: 999px;
+      padding: 2px 12px;
+      margin-bottom: 10px;
+    }
+    .skill { border-top: 5px solid var(--green); }
+    .skill p, .work p { color: var(--sub); font-size: 15px; }
+
+    /* 連絡先 */
+    .contact {
+      margin: 64px 0 40px;
+      padding: 48px 24px;
+      border-radius: 24px;
+      background: var(--green);
+      color: #fff;
+      text-align: center;
+    }
+    .contact ul { list-style: none; margin: 0 auto; max-width: 520px; text-align: left; }
+    .contact li { background: rgba(255,255,255,0.12); border-radius: 12px; padding: 10px 16px; margin-bottom: 10px; }
+    .contact .button { background: #fff; color: var(--orange-dark); }
+
+    footer { text-align: center; font-size: 13px; color: var(--sub); padding: 0 20px 32px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap">
+      <div class="sun" aria-hidden="true">🍊</div>
+      <p class="role">株式会社Niwa2 代表</p>
+      <h1>松尾有香</h1>
+      <p class="catch"><span>小さくても、熱がある地域を。</span><span>最初の地は大村。</span></p>
+      <a class="button" href="#contact">一緒にやろう</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <section>
+      <h2>自己紹介</h2>
+      <div class="box">
+        <p>大学を休学し、株式会社Niwa2の代表として、地域で事業をつくる仕事をしています。CO-DEJIMA INCUBATE 1期生です。</p>
+        <p>目指しているのは「小さくても、熱がある地域」。最初の地として、大村で活動しています。</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>実績・取り組み</h2>
+      <div class="grid">
+        <article class="box work">
+          <span class="icon" aria-hidden="true">🏠</span>
+          <span class="tag">コミュニティ運営</span>
+          <h3>RE:BASE OMURA</h3>
+          <p>大村のU22コミュニティを立ち上げ、運営しています。進学や就職で大村を離れた後も「帰ってきたい場所・理由」を、若者自身の手でつくる場です。1期生を募集し、地域を巻き込む謎解きプロジェクトを企画中です。</p>
+        </article>
+        <article class="box work">
+          <span class="icon" aria-hidden="true">🌱</span>
+          <span class="tag">構想・検証中</span>
+          <h3>Zaku2</h3>
+          <p>農地を、農家さん以外の人にとっても「通う場」にする事業です。大村のみかん農園1件との協力が決まっています。</p>
+        </article>
+        <article class="box work">
+          <span class="icon" aria-hidden="true">🤝</span>
+          <span class="tag">インターン</span>
+          <h3>ORANGE 協力団体営業</h3>
+          <p>「瀬戸内と」のインターンとして、学生コミュニティORANGEの協力団体を増やす営業を担当。意味のある広げ方の基準づくり、営業先の優先順位付け、初回連絡文の準備まで行っています。</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>得意なこと</h2>
+      <div class="grid">
+        <div class="box skill">
+          <h3>🚀 企画から実行まで</h3>
+          <p>考えるだけで終わらせず、一貫してやり切ります。</p>
+        </div>
+        <div class="box skill">
+          <h3>🫶 コミュニティ運営</h3>
+          <p>若者との関係づくりを大切にしながら、場を運営します。</p>
+        </div>
+        <div class="box skill">
+          <h3>🎬 SNS運用・動画編集</h3>
+          <p>SNSでの発信と、動画の編集ができます。</p>
+        </div>
+        <div class="box skill">
+          <h3>📋 営業の設計</h3>
+          <p>営業先のリストアップと、初回アプローチを設計します。</p>
+        </div>
+        <div class="box skill">
+          <h3>🧮 事業の数字設計</h3>
+          <p>センターピン（一番大事な要点）と成立条件から考えます。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>一緒にやりませんか？</h2>
+      <ul>
+        <li>🔥 地域で何かやりたい若者の方</li>
+        <li>🍊 農地を「通う場」にすることに興味がある、農地を貸してくださる農家さん</li>
+        <li>🏢 企業研修や福利厚生をご担当の方</li>
+        <li>✨ 一緒に面白いことをやってくれる大人の方</li>
+      </ul>
+      <a class="button" href="mailto:sample@example.com">メールで声をかける</a>
+    </section>
+
+  </main>
+
+  <footer>© 2026 松尾有香</footer>
+
+</body>
+</html>
